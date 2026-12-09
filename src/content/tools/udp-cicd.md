@@ -1,8 +1,7 @@
 ---
 title: Unified Data Platform Deployment (udp-cicd)
 description: Declarative infrastructure-as-code deployment tool for Microsoft Fabric, distributed as a .NET global tool, that manages Fabric items, Entra identities, and Azure resources from a single YAML manifest across environments.
-url: https://github.com/PatrickGallucci/udp-cicd
-docs_url: https://patrickgallucci.github.io/udp-cicd/
+url: https://www.nuget.org/packages/udp-cicd
 category: devops-cicd
 type: cli
 tags: [iac, deployment, automation, mcp, dotnet, community]
@@ -25,4 +24,4 @@ Use it when a project spans more than just Fabric items, so that Fabric, Entra, 
 
 ## Getting started
 
-Install the CLI as a .NET global tool (`dotnet tool install --global udp-cicd`), and optionally the MCP companion (`udp-cicd-mcp`). Run `udp-cicd init --template medallion` to scaffold a project, then `validate`, `plan --target prod`, and `deploy --target prod`. You need the .NET 9 SDK, the Azure CLI, and an active Fabric capacity; `udp-cicd diag` checks the runtime, Azure CLI, and Fabric connectivity. udp-cicd is a community project in public preview, not a Microsoft product; see the documentation site for the full manifest reference and tested item types.
+Install the CLI as a .NET global tool (`dotnet tool install --global udp-cicd`), and optionally the MCP companion (`udp-cicd-mcp`). Run `udp-cicd init --template medallion` to scaffold a project, then `validate`, `plan --target prod`, and `deploy --target prod`. You need the .NET 9 SDK, the Azure CLI, and an active Fabric capacity; `udp-cicd diag` checks the runtime, Azure CLI, and Fabric connectivity. udp-cicd is a community project in public preview, not a Microsoft product. The package page includes the manifest reference and tested item types; its links to the original repository and documentation site currently return 404.
